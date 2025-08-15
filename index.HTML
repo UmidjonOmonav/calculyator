@@ -1,0 +1,156 @@
+`<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            background-color: black;
+        }
+    </style>
+</head>
+<body>
+    <label for=""></label>
+    <input placeholder="0" style="font-size: 35px; width: 620px; height: 100px; background-color: aliceblue; transform: translate(500px, 150px); border-radius: 20px; text-align: right;" id="result" type="text">
+
+    <div style="width: 630px; height: 530px; border: px solid beige; transform: translate(500px, 150px);"><table>
+        <tr>
+            <th><button onclick="key(`(`)" style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(56, 56, 56);"><h1>(</h1></button></th>
+            <th><button onclick="key(`)`)" style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(56, 56, 56);"><h1>)</h1></button></th>
+            <th><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(252, 161, 26); margin-left: -105px;" onclick="bos()"><h1>AC</h1></button></th>
+            <th><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(252, 161, 26); margin-left: -205px;" onclick="key4()"><h1>DEL</h1></button></th>
+            <th><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(252, 161, 26); margin-left: -205px;" onclick="davay(`/`)"><h1>/</h1></button></th>
+            <th><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(252, 161, 26); margin-left: -110px;" onclick="davay(`*`)"><h1>*</h1></button></th>
+        </tr>
+
+        <tr>
+            <td><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(56, 56, 56);" onclick="kvadrat2(`^2`)"><h1>^2</h1></button></td>
+            <td><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(56, 56, 56);" onclick="kvadrat3(`^3`)"><h1>^3</h1></button></td>
+            <td><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(56, 56, 56);" onclick="key9(7)"><h1>7</h1></button></td>
+            <td><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(56, 56, 56); margin-left: -105px;" onclick="key10(8)"><h1>8</h1></button></td>
+            <td><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(56, 56, 56); margin-left: -105px;" onclick="key11(9)"><h1>9</h1></button></td>
+            <td><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(252, 161, 26); margin-left: -105px;" onclick="key12(`-`)"><h1>-</h1></button></td>
+        </tr>
+
+<tr>
+            <td><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(56, 56, 56);" onclick="key13(`&#10003;`)"><h1><span>&#10003;</span></h1></button></td>
+            <td><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(56, 56, 56);" onclick="key14(`&#8731`)"><h1><span>&#8731</span></h1></button></td>
+            <td><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(56, 56, 56);" onclick="key15(6)"><h1>6</h1></button></td>
+            <td><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(56, 56, 56); margin-left: -105px;" onclick="key16(`5`)"><h1>5</h1></button></td>
+            <td><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(56, 56, 56); margin-left: -105px;" onclick="key17(`4`)"><h1>4</h1></button></td>
+            <td><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(252, 161, 26); margin-left: -105px;" onclick="key18(`+`)"><h1>+</h1></button></td>
+        </tr>
+
+        <tr>
+            <td><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(56, 56, 56);" onclick="key19(`!`)"><h1>!</h1></button></td>
+            <td><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(56, 56, 56);" onclick="key20(sin)"><h1>sin</h1></button></td>
+            <td><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(56, 56, 56);" onclick="key21(1)"><h1>1</h1></button></td>
+            <td><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(56, 56, 56); margin-left: -105px;" onclick="key22(2)"><h1>2</h1></button></td>
+            <td><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(56, 56, 56); margin-left: -105px;"  onclick="key23(3)"><h1>3</h1></button></td>
+        </tr>
+
+        <tr>
+            <td><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(56, 56, 56);" onclick="ke24(cos)"><h1>cos</h1></button></td>
+            <td><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(56, 56, 56);" onclick="key25(tan)"><h1>tan</h1></button></td>
+            <td><button style="width: 205px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(56, 56, 56);" onclick="key26(0)"><h1>0</h1></button></td>
+            <td><button style="width: 100px; height: 100px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(56, 56, 56); margin-left: 0%;" onclick="key27(`.`)"><h1>.</h1></button></td>
+            <td><button style="width: 100px; height: 210px; border: 1px solid rgb(24, 23, 23); border-radius: 20px; color: #ffffff; background-color: rgb(255, 61, 61); margin-top: -100px; margin-left: -px;" onclick="Hisobla(``)"><h1>=</h1></button></td>
+        </tr>
+    </table></div>
+
+    <script>
+
+        function key(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function key21(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function bos() {
+            let result = document.getElementById('result');
+            result.value = "";
+        }
+
+        function key4() {
+           let result = document.getElementById('result');
+           result.value = result.value.slice(0, -1);
+        }
+        function davay(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+
+        function key9(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function Hisobla() {
+            let result = document.getElementById('result');
+         try {
+            result.value = eval(result.value);
+        }   catch {
+            }
+        }
+        function key10(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function kvadrat2() {
+            let result = document.getElementById('result');
+            result.value = Math.pow(Number(result.value), 2);
+        }
+        function kvadrat3() {
+            let result = document.getElementById('result');
+            result.value = Math.pow(Number(result.value), 3);
+        }
+        function key11(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function key12(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function key15(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function key16(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function key17(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function key18(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function key19(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function key22(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function key23(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function key26(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+        function key27(number) {
+            let result = document.getElementById(`result`)
+            result.value += number
+        }
+    </script>
+</body>
+</html>
